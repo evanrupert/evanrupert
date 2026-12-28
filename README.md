@@ -3,11 +3,6 @@
 I am a software developer living in Florida and I have a love for technology. 
 I mostly work on DevOps, Web Development, and optimizing how development teams work.
 
-
-![](https://github.com/evanrupert/github-stats/blob/master/generated/overview.svg)
-![](https://github.com/evanrupert/github-stats/blob/master/generated/languages.svg)
-
-
 ### ⚙️  Tech I Like
 
 ![](https://img.shields.io/badge/OS-macOS-informational?style=flat&logo=apple&logoColor=white&color=58a6ff)
@@ -30,8 +25,6 @@ I mostly work on DevOps, Web Development, and optimizing how development teams w
 [![](https://img.shields.io/badge/-LinkedIn-informational?style=flat&logo=linkedin&logoColor=white&color=0077B5)](https://www.linkedin.com/in/evan-rupert)
 [![](https://img.shields.io/badge/-DevPost-informational?style=flat&logo=devpost&logoColor=white&color=1F78D1)](https://devpost.com/EvanRupert)
 [![](https://img.shields.io/badge/-GitHub-informational?style=flat&logo=github&logoColor=white&color=181717)](https://github.com/evanrupert)
-
-Thanks to [github-stats](https://github.com/jstrieb/github-stats) for the cool profile stat blocks.
 
 <!--
 **evanrupert/evanrupert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
